@@ -1,0 +1,17 @@
+# generated results
+outputs/
+logs/
+tables/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# environment files
+.env
+.venv/
+venv/
+conda-env/
+
+# system files
+.DS_Store
